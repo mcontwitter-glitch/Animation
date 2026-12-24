@@ -1,0 +1,16 @@
+# Python virtualenv & caches
+venv/
+__pycache__/
+*.py[cod]
+
+# Node dependencies
+web/node_modules/
+
+# Cloned upstream repo (re-clone via setup)
+blender-mcp/
+
+# Logs & generated media
+pipeline/*.log
+renders/*.mp4
+renders/*.png
+.DS_Store
