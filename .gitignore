@@ -14,3 +14,9 @@ pipeline/*.log
 renders/*.mp4
 renders/*.png
 .DS_Store
+otherside/
+scenes/v2/
+scenes/*.blend1
+renders/king_frames/
+renders/v2check/
+renders/*.log
